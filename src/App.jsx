@@ -17,7 +17,7 @@ function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>🎵 Disco Classics 🎵</h1>
+        <h1>🎵 숙명여고 양재천 모임 🎵</h1>
         <p className="site-name">Ssongliz_box</p>
         <p>1970-80년대 디스코 시대의 불후의 명곡들</p>
       </header>
