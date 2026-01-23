@@ -11,6 +11,7 @@ function App() {
     <div className="app">
       <header className="header">
         <h1>🎵 Disco Classics 🎵</h1>
+        <p className="site-name">Ssongliz_box</p>
         <p>1970-80년대 디스코 시대의 불후의 명곡들</p>
       </header>
 
@@ -35,7 +36,7 @@ function App() {
       </main>
 
       <footer className="footer">
-        <p>© 2026 Disco Classics | 엄마를 위한 노래 연습 웹사이트</p>
+        <p>© 2026 Ssongliz_box - Disco Classics | 엄마를 위한 노래 연습 웹사이트</p>
       </footer>
     </div>
   )

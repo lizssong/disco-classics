@@ -41,6 +41,19 @@ body {
   margin: 0;
 }
 
+.site-name {
+  font-size: 1.5em !important;
+  color: #ff69b4 !important;
+  font-weight: bold;
+  margin: 15px 0 10px 0 !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #ff69b4, #ff1493);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
 .song-selector {
   display: flex;
   gap: 15px;
