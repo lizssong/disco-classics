@@ -3,109 +3,113 @@ export const sexyMusicLyrics = {
   artist: "The Nolans",
   year: 1980,
   album: "Making Waves",
-  sections: [
-    {
-      type: "verse",
-      number: 1,
-      english: `Well I head on out at the local disco hall
-Where the kids get down to the funky disco wall
-Well the music hit me high it hit me low
-Oh babe, I was getting it all`,
-      korean: `현지 디스코 홀에 나가봤지
-애들이 펑키한 디스코 벽에 맞춰 신나게 춤추는 곳
-음악이 나를 위아래로 때리네
-오 베이비, 난 다 느껴지고 있었어`
-    },
-    {
-      type: "preChorus",
-      english: `Through the smoky funky scene
-Man, you should have been
-They have those disco lights
-Flashing through the night`,
-      korean: `연기 자욱한 펑키한 현장 속으로
-야 너도 거기 있었어야 했어
-디스코 라이트들이 밤새 깜빡이고 있잖아`
-    },
-    {
-      type: "chorus",
-      english: `Sexy music, on the wall
-Sexy music, I was getting it all
-Sexy sexy music, on the wall
-Sexy music I was getting it all`,
-      korean: `섹시한 음악, 벽에 울려 퍼져
-섹시한 음악, 난 다 받고 있었어
-섹시 섹시 음악, 벽에 울려 퍼져
-섹시한 음악 난 다 받고 있었어`
-    },
-    {
-      type: "verse",
-      number: 2,
-      english: `Ooo reflections in the night
-Sexy actions in the light
-All those shadows turn me on
-One look and I was gone
-Yeah, yeah, yeah`,
-      korean: `오오 밤 속의 반사들
-빛 속의 섹시한 움직임들
-그 모든 그림자가 날 흥분시켜
-한 번 보기만 해도 난 완전히 빠져버렸어
-Yeah, yeah, yeah`
-    },
-    {
-      type: "verse",
-      number: 3,
-      english: `When I checked the time I should be heading home
-I'm shaking to that rhythm in my soul
-Those shadows flickered high they flickered low
-Oh babe, nearly lost control`,
-      korean: `시간 확인해보니 집에 가야 할 때인데
-영혼 속 리듬에 몸이 떨려
-그림자들이 위로 아래로 깜빡이네
-오 베이비, 거의 자제력을 잃을 뻔했어`
-    },
-    {
-      type: "bridge",
-      english: `Ooooo sexy music
-Sex Sex`,
-      korean: `오오오 섹시한 음악
-섹스 섹스`
-    },
-    {
-      type: "outro",
-      english: `Through the smoky funky scene
-Man you should have been
-We raised our body heat
-As we danced on to the best
-
-Oo reflections in the night
-Sexy actions in the light
-How those shadows turn me on
-One look and I was gone
-
-Sexy music, on the wall
-Sexy music, I was getting it all
-Sexy sexy music, on the wall
-Sexy music, I was getting it all
-(반복 fade out)`,
-      korean: `연기 자욱한 펑키한 현장 속으로
-야 너도 거기 있었어야 했어
-우린 몸의 열기를 높였지
-최고의 춤을 추면서
-
-오오 밤 속의 반사들
-빛 속의 섹시한 움직임들
-그 그림자들이 날 얼마나 흥분시키는지
-한 번 보기만 해도 난 완전히 빠져버렸어
-
-섹시한 음악, 벽에 울려 퍼져
-섹시한 음악, 난 다 받고 있었어
-섹시 섹시 음악, 벽에 울려 퍼져
-섹시한 음악 난 다 받고 있었어
-(섹시 섹시 음악 반복)`
-    }
-  ],
+  youtubeLink: "https://youtube.com/watch?v=DD9XnSHANEY&si=qll3lmWU2gGZMJCj",
   meaning: "1979~1980년대 디스코 스타일의 전형적인 업템포 곡으로, 디스코장의 뜨거운 분위기를 섹시하게 표현한 곡입니다.",
-  geniusLink: "https://genius.com/The-nolans-sexy-music-lyrics",
-  musixmatchLink: "https://www.musixmatch.com/lyrics/The-Nolans/Sexy-Music",
-  youtubeLink: "https://www.youtube.com/watch?v=DD9XnSHANEY"
-};
+  lyrics: [
+    {
+      section: '[Verse 1]',
+      lines: [
+        {
+          english: "Well I head on out at the local disco hall",
+          pronunciation: "웰 아이 헤드 온 아웃 앳 더 로컬 디스코 홀",
+          korean: "현지 디스코 홀에 나가봤지"
+        },
+        {
+          english: "Where the kids get down to the funky disco wall",
+          pronunciation: "웨어 더 키즈 겟 다운 투 더 펑키 디스코 월",
+          korean: "애들이 펑키한 디스코 벽에 맞춰 신나게 춤추는 곳"
+        },
+        {
+          english: "Well the music hit me high it hit me low",
+          pronunciation: "웰 더 뮤직 힛 미 하이 잇 힛 미 로우",
+          korean: "음악이 나를 위아래로 때리네"
+        },
+        {
+          english: "Oh babe, I was getting it all",
+          pronunciation: "오 베이브, 아이 워즈 게팅 잇 올",
+          korean: "오 베이비, 난 다 느껴지고 있었어"
+        }
+      ]
+    },
+    {
+      section: '[Pre-Chorus]',
+      lines: [
+        {
+          english: "Through the smoky funky scene",
+          pronunciation: "스루 더 스모키 펑키 씬",
+          korean: "연기 자욱한 펑키한 현장 속으로"
+        },
+        {
+          english: "Man, you should have been",
+          pronunciation: "맨, 유 슈드 해브 빈",
+          korean: "야 너도 거기 있었어야 했어"
+        },
+        {
+          english: "They have those disco lights",
+          pronunciation: "데이 해브 도우즈 디스코 라이츠",
+          korean: "디스코 라이트들이"
+        },
+        {
+          english: "Flashing through the night",
+          pronunciation: "플래싱 스루 더 나잇",
+          korean: "밤새 깜빡이고 있잖아"
+        }
+      ]
+    },
+    {
+      section: '[Chorus]',
+      lines: [
+        {
+          english: "Sexy music, on the wall",
+          pronunciation: "섹시 뮤직, 온 더 월",
+          korean: "섹시한 음악, 벽에 울려 퍼져"
+        },
+        {
+          english: "Sexy music, I was getting it all",
+          pronunciation: "섹시 뮤직, 아이 워즈 게팅 잇 올",
+          korean: "섹시한 음악, 난 다 받고 있었어"
+        },
+        {
+          english: "Sexy sexy music, on the wall",
+          pronunciation: "섹시 섹시 뮤직, 온 더 월",
+          korean: "섹시 섹시 음악, 벽에 울려 퍼져"
+        },
+        {
+          english: "Sexy music I was getting it all",
+          pronunciation: "섹시 뮤직 아이 워즈 게팅 잇 올",
+          korean: "섹시한 음악 난 다 받고 있었어"
+        }
+      ]
+    },
+    {
+      section: '[Verse 2]',
+      lines: [
+        {
+          english: "Ooo reflections in the night",
+          pronunciation: "우우 리플렉션즈 인 더 나잇",
+          korean: "오오 밤 속의 반사들"
+        },
+        {
+          english: "Sexy actions in the light",
+          pronunciation: "섹시 액션즈 인 더 라잇",
+          korean: "빛 속의 섹시한 움직임들"
+        },
+        {
+          english: "All those shadows turn me on",
+          pronunciation: "올 도우즈 섀도우즈 턴 미 온",
+          korean: "그 모든 그림자가 날 흥분시켜"
+        },
+        {
+          english: "One look and I was gone",
+          pronunciation: "원 룩 앤드 아이 워즈 곤",
+          korean: "한 번 보기만 해도 난 완전히 빠져버렸어"
+        },
+        {
+          english: "Yeah, yeah, yeah",
+          pronunciation: "예, 예, 예",
+          korean: "Yeah, yeah, yeah"
+        }
+      ]
+    }
+  ]
+}

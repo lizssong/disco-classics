@@ -4,7 +4,7 @@
   padding: 40px;
   color: white;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-  max-width: 900px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
@@ -68,9 +68,10 @@
 
 .lyrics-controls {
   display: flex;
-  gap: 20px;
+  gap: 15px;
   margin-bottom: 25px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .lyrics-controls label {
@@ -78,11 +79,12 @@
   align-items: center;
   gap: 8px;
   cursor: pointer;
-  font-size: 1em;
+  font-size: 0.95em;
   background: rgba(255, 255, 255, 0.15);
-  padding: 8px 15px;
+  padding: 10px 15px;
   border-radius: 20px;
   transition: background 0.3s;
+  white-space: nowrap;
 }
 
 .lyrics-controls label:hover {
@@ -100,12 +102,12 @@
   border-radius: 10px;
   padding: 25px;
   margin-bottom: 25px;
-  max-height: 600px;
+  max-height: 700px;
   overflow-y: auto;
 }
 
 .lyrics-section {
-  margin-bottom: 25px;
+  margin-bottom: 30px;
   padding-bottom: 20px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
@@ -116,40 +118,59 @@
   padding-bottom: 0;
 }
 
-.lyrics-section h4 {
-  margin: 0 0 12px 0;
+.section-title {
+  margin: 0 0 15px 0;
   font-size: 1.1em;
   color: #ffd700;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
-.lyrics-content {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+.lyrics-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
-@media (max-width: 768px) {
-  .lyrics-content {
-    grid-template-columns: 1fr;
-  }
+.lyrics-line {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border-left: 3px solid #ffd700;
 }
 
 .lyrics-english,
+.lyrics-pronunciation,
 .lyrics-korean {
-  line-height: 1.8;
+  line-height: 1.6;
   font-size: 0.95em;
+  margin: 0;
 }
 
 .lyrics-english p,
+.lyrics-pronunciation p,
 .lyrics-korean p {
-  margin: 5px 0;
+  margin: 0;
   padding: 0;
+}
+
+.lyrics-english {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.lyrics-pronunciation {
+  color: #ffb6c1;
+  font-size: 0.9em;
+  font-style: italic;
 }
 
 .lyrics-korean {
   color: #ffe4b5;
+  font-weight: 500;
 }
 
 .song-links {
@@ -202,4 +223,33 @@
 
 .lyrics-container::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+  .song-card {
+    padding: 20px;
+  }
+
+  .song-header h2 {
+    font-size: 2em;
+  }
+
+  .lyrics-controls {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .lyrics-controls label {
+    justify-content: center;
+  }
+
+  .lyrics-line {
+    padding: 10px;
+  }
+
+  .lyrics-english,
+  .lyrics-pronunciation,
+  .lyrics-korean {
+    font-size: 0.9em;
+  }
 }

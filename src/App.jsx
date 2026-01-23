@@ -1,11 +1,18 @@
 import { useState } from 'react'
 import './App.css'
 import SongCard from './components/SongCard'
-import { hotStuffLyrics } from './data/hotStuffLyrics'
+import { wantedLyrics } from './data/wantedLyrics'
 import { sexyMusicLyrics } from './data/sexyMusicLyrics'
+import { hotStuffLyrics } from './data/hotStuffLyrics'
 
 function App() {
-  const [selectedSong, setSelectedSong] = useState('hotStuff')
+  const [selectedSong, setSelectedSong] = useState('wanted')
+
+  const songs = [
+    { id: 'wanted', title: 'Wanted - Bonnie Tyler', data: wantedLyrics },
+    { id: 'sexyMusic', title: 'Sexy Music - The Nolans', data: sexyMusicLyrics },
+    { id: 'hotStuff', title: 'Hot Stuff - Donna Summer', data: hotStuffLyrics }
+  ]
 
   return (
     <div className="app">
@@ -16,23 +23,21 @@ function App() {
       </header>
 
       <nav className="song-selector">
-        <button 
-          className={`song-btn ${selectedSong === 'hotStuff' ? 'active' : ''}`}
-          onClick={() => setSelectedSong('hotStuff')}
-        >
-          Hot Stuff - Donna Summer
-        </button>
-        <button 
-          className={`song-btn ${selectedSong === 'sexyMusic' ? 'active' : ''}`}
-          onClick={() => setSelectedSong('sexyMusic')}
-        >
-          Sexy Music - The Nolans
-        </button>
+        {songs.map((song) => (
+          <button 
+            key={song.id}
+            className={`song-btn ${selectedSong === song.id ? 'active' : ''}`}
+            onClick={() => setSelectedSong(song.id)}
+          >
+            {song.title}
+          </button>
+        ))}
       </nav>
 
       <main className="main-content">
-        {selectedSong === 'hotStuff' && <SongCard song={hotStuffLyrics} />}
-        {selectedSong === 'sexyMusic' && <SongCard song={sexyMusicLyrics} />}
+        {songs.map((song) => (
+          selectedSong === song.id && <SongCard key={song.id} song={song.data} />
+        ))}
       </main>
 
       <footer className="footer">

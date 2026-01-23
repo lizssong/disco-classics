@@ -8,6 +8,7 @@ function extractYouTubeId(url) {
 
 function SongCard({ song }) {
   const [showEnglish, setShowEnglish] = useState(true)
+  const [showPronunciation, setShowPronunciation] = useState(true)
   const [showKorean, setShowKorean] = useState(true)
 
   const youtubeId = extractYouTubeId(song.youtubeLink)
@@ -22,7 +23,7 @@ function SongCard({ song }) {
 
       {youtubeId && (
         <div className="video-container">
-          <h3>뮤직비디오</h3>
+          <h3>🎬 뮤직비디오</h3>
           <iframe
             width="100%"
             height="400"
@@ -46,7 +47,15 @@ function SongCard({ song }) {
             checked={showEnglish} 
             onChange={(e) => setShowEnglish(e.target.checked)}
           />
-          영어 가사 보기
+          📝 영어 가사
+        </label>
+        <label>
+          <input 
+            type="checkbox" 
+            checked={showPronunciation} 
+            onChange={(e) => setShowPronunciation(e.target.checked)}
+          />
+          🔊 발음 가이드
         </label>
         <label>
           <input 
@@ -54,46 +63,48 @@ function SongCard({ song }) {
             checked={showKorean} 
             onChange={(e) => setShowKorean(e.target.checked)}
           />
-          한국어 번역 보기
+          🇰🇷 한국어 번역
         </label>
       </div>
 
       <div className="lyrics-container">
-        {song.sections.map((section, index) => (
-          <div key={index} className={`lyrics-section ${section.type}`}>
-            {section.number && <h4>[Verse {section.number}]</h4>}
-            {section.label && <h4>[{section.label}]</h4>}
-            {!section.number && !section.label && (
-              <h4>[{section.type.charAt(0).toUpperCase() + section.type.slice(1)}]</h4>
-            )}
+        {song.lyrics && song.lyrics.map((section, index) => (
+          <div key={index} className="lyrics-section">
+            <h4 className="section-title">{section.section}</h4>
             
-            <div className="lyrics-content">
-              {showEnglish && (
-                <div className="lyrics-english">
-                  {section.english.split('\n').map((line, i) => (
-                    <p key={i}>{line}</p>
-                  ))}
+            <div className="lyrics-lines">
+              {section.lines.map((line, lineIndex) => (
+                <div key={lineIndex} className="lyrics-line">
+                  {showEnglish && (
+                    <div className="lyrics-english">
+                      <p>{line.english}</p>
+                    </div>
+                  )}
+                  
+                  {showPronunciation && (
+                    <div className="lyrics-pronunciation">
+                      <p>{line.pronunciation}</p>
+                    </div>
+                  )}
+                  
+                  {showKorean && (
+                    <div className="lyrics-korean">
+                      <p>{line.korean}</p>
+                    </div>
+                  )}
                 </div>
-              )}
-              
-              {showKorean && (
-                <div className="lyrics-korean">
-                  {section.korean.split('\n').map((line, i) => (
-                    <p key={i}>{line}</p>
-                  ))}
-                </div>
-              )}
+              ))}
             </div>
           </div>
         ))}
       </div>
 
       <div className="song-links">
-        <h3>전체 가사 보기</h3>
-        <a href={song.geniusLink} target="_blank" rel="noopener noreferrer" className="link-btn">
+        <h3>📚 전체 가사 보기</h3>
+        <a href="https://genius.com" target="_blank" rel="noopener noreferrer" className="link-btn">
           Genius Lyrics (영어)
         </a>
-        <a href={song.musixmatchLink} target="_blank" rel="noopener noreferrer" className="link-btn">
+        <a href="https://www.musixmatch.com" target="_blank" rel="noopener noreferrer" className="link-btn">
           Musixmatch (다국어)
         </a>
         <a href={song.youtubeLink} target="_blank" rel="noopener noreferrer" className="link-btn">
